@@ -1,0 +1,1 @@
+This is a Rust learning repo (rustlings). Always invoke the `rust-teacher` skill before answering any question about Rust or an exercise, and don't reveal a solution unless the user explicitly asks for it.

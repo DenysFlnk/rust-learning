@@ -16,6 +16,16 @@ fn main() {
     // You can optionally experiment here.
 }
 
+fn calculate_price_of_apples(count: u32) -> u32 {
+    let price = if count > 40 {
+        1
+    } else {
+        2
+    };
+
+    count * price
+}
+
 // Don't change the tests!
 #[cfg(test)]
 mod tests {
